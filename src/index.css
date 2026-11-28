@@ -1,0 +1,70 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* Custom scrollbar for luxury aesthetics */
+  ::-webkit-scrollbar {
+    width: 7px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #FAF7F2;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #D4AF37;
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #B76E79;
+  }
+}
+
+/* Luxury Utilities */
+.gold-gradient-text {
+  background: linear-gradient(135deg, #B76E79 0%, #D4AF37 50%, #A6823B 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gold-gradient-bg {
+  background: linear-gradient(135deg, #D4AF37 0%, #F3E5AB 45%, #C5A059 100%);
+}
+
+.rosegold-gradient-bg {
+  background: linear-gradient(135deg, #B76E79 0%, #D89A9E 50%, #D4AF37 100%);
+}
+
+.luxury-glass {
+  background: rgba(253, 251, 247, 0.82);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(212, 175, 55, 0.22);
+}
+
+.luxury-glass-dark {
+  background: rgba(23, 23, 23, 0.82);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(212, 175, 55, 0.3);
+}
+
+.luxury-shimmer-border {
+  position: relative;
+  background: linear-gradient(60deg, #D4AF37, #F3E5AB, #B76E79, #D4AF37);
+  background-size: 300% 300%;
+  animation: shimmer 4s ease infinite;
+}
+
+/* Hide scrollbar for clean carousels */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
